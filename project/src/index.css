@@ -1,0 +1,22 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: rgba(95, 183, 235, 0.87);
+  color:rgb(0, 0, 0);
+
+
+}
+
+
+.Card{
+  padding:30px;
+  border-radius: 2rem;
+  
+  background-color: #ffffff;
+  width:520px;
+  img{
+    border-radius: 1rem;
+    width:520px;
+  }
+}
